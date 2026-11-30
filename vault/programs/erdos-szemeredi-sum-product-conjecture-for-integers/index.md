@@ -27,6 +27,8 @@ Prove that for every epsilon greater than zero there is a constant c_epsilon gre
 
 - [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/pm-109-formalize|Formalize Erdos-Szemeredi Sum-Product Conjecture for Integers in Lean 4]] `verified` · w20
 - [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/pm-109-frontier|Map barriers, subcases & attack frontier for Erdos-Szemeredi Sum-Product Conjecture for Integers]] `verified` · w30
+- [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/frt_aa42f126efcc|Push the frontier: Erdos-Szemeredi Sum-Product Conjecture for Integers]] `verified` · w60
+- [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/task_31aec76eaadf95d8|Classify product collisions at the sharp interval threshold]] `verified` · w10
 
 <!-- agihome:end -->
 

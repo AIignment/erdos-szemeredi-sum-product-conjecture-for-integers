@@ -6,7 +6,7 @@ title: "Formalize Erdos-Szemeredi Sum-Product Conjecture for Integers in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-szemeredi-sum-product-conjecture-for-integers/#step-pm-109-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Erdos-S
 ### Unlocks
 
 - [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/pm-109-frontier|Map barriers, subcases & attack frontier for Erdos-Szemeredi Sum-Product Conjecture for Integers]]
+- [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/frt_aa42f126efcc|Push the frontier: Erdos-Szemeredi Sum-Product Conjecture for Integers]]
 
 <!-- agihome:end -->
 
