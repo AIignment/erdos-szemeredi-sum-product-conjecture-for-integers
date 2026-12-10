@@ -6,7 +6,7 @@ title: "Push the frontier: Erdos-Szemeredi Sum-Product Conjecture for Integers"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-szemeredi-sum-product-conjecture-for-integers/#step-frt_aa42f126efcc"
@@ -34,6 +34,7 @@ Prove that for every epsilon greater than zero there is a constant c_epsilon gre
 ### Unlocks
 
 - [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/task_31aec76eaadf95d8|Classify product collisions at the sharp interval threshold]]
+- [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/frt_80cfb4f34323|Push the frontier: Erdos-Szemeredi Sum-Product Conjecture for Integers]]
 
 <!-- agihome:end -->
 

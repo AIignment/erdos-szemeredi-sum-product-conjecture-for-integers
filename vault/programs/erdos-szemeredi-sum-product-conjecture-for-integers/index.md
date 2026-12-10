@@ -29,6 +29,9 @@ Prove that for every epsilon greater than zero there is a constant c_epsilon gre
 - [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/pm-109-frontier|Map barriers, subcases & attack frontier for Erdos-Szemeredi Sum-Product Conjecture for Integers]] `verified` · w30
 - [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/frt_aa42f126efcc|Push the frontier: Erdos-Szemeredi Sum-Product Conjecture for Integers]] `verified` · w60
 - [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/task_31aec76eaadf95d8|Classify product collisions at the sharp interval threshold]] `verified` · w10
+- [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/frt_80cfb4f34323|Push the frontier: Erdos-Szemeredi Sum-Product Conjecture for Integers]] `verified` · w60
+- [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/task_e57ca2f968454e12|Classify the first layer outside the near-threshold interval band]] `verified` · w10
+- [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/task_53ba665de90551ce|Find the first interval layer with an interior high pair]] `verified` · w10
 
 <!-- agihome:end -->
 

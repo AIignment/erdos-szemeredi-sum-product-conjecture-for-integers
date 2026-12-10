@@ -6,7 +6,7 @@ title: "Classify product collisions at the sharp interval threshold"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-szemeredi-sum-product-conjecture-for-integers/#step-task_31aec76eaadf95d8"
@@ -29,6 +29,10 @@ Refine the upper bound by the exact positive gap g between offset sums. Determin
 ### Requires
 
 - [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/frt_aa42f126efcc|Push the frontier: Erdos-Szemeredi Sum-Product Conjecture for Integers]]
+
+### Unlocks
+
+- [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/frt_80cfb4f34323|Push the frontier: Erdos-Szemeredi Sum-Product Conjecture for Integers]]
 
 <!-- agihome:end -->
 

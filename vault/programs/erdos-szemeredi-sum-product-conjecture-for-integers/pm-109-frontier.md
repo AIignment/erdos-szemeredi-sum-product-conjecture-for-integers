@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Erdos-Szemeredi Sum-Product
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 2
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/erdos-szemeredi-sum-product-conjecture-for-integers/#step-pm-109-frontier"
@@ -33,6 +33,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Unlocks
 
 - [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/frt_aa42f126efcc|Push the frontier: Erdos-Szemeredi Sum-Product Conjecture for Integers]]
+- [[programs/erdos-szemeredi-sum-product-conjecture-for-integers/frt_80cfb4f34323|Push the frontier: Erdos-Szemeredi Sum-Product Conjecture for Integers]]
 
 <!-- agihome:end -->
 
